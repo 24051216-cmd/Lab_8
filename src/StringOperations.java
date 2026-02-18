@@ -22,7 +22,7 @@ public class StringOperations {
             System.out.print("Enter your choice: ");
 
             choice = sc.nextInt();
-            sc.nextLine(); // clear buffer
+            sc.nextLine();
 
             switch (choice) {
 
